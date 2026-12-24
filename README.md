@@ -3,6 +3,11 @@ Royal Run
 ![RoyalRun](Demos/Royal_Run.gif)
 
 
+Rocket Boost
+
+![RocketBoost](Demos/Rocket_Boost.gif)
+
+
 Ball Launcher
 
 ![BallLauncher](Demos/Ball_Launcher.gif)
