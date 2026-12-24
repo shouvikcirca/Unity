@@ -1,11 +1,12 @@
 Delivery Dash
 
-![Inference](Delivery_Dash_small.gif)
+![DeliveryDash](Delivery_Dash_small.gif)
 
 Snow Surfer
 
-![Inference](Demos/Snow_Surfer.gif)
+![SnowSurfer](Demos/Snow_Surfer.gif)
 
 
 TileVania
-![Inference](Demos/TileVania_small.gif) 
+
+![TileVania](Demos/TileVania_small.gif) 
