@@ -1,6 +1,6 @@
 Delivery Dash
 
-![DeliveryDash](Delivery_Dash_small.gif)
+![DeliveryDash](Demos/Delivery_Dash_small.gif)
 
 Snow Surfer
 
